@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "article10",
+      "file": "blog/article10.html",
+      "title": "Bitcoin Crashes Below $42,000 as a Quantum Warning, a Jobs Shock and a Looming Rate Hike Collide",
+      "category": "Crypto Pulse",
+      "date": "2026-12-07",
+      "read_time": "5 min read",
+      "description": "Bitcoin fell from nearly $60,000 to below $42,000 in five days after a U.S. security agency warning about cryptography, a shock jobs report, and a near-certain Fed rate hike collided in one week. Here is what happened and what money learners can take from it.",
+      "thumb_class": "blog-thumb-crypto",
+      "thumb_icon": "<svg class=\"icon-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M13 2.2 4.4 13.6h5.7l-1 8.2 8.5-11.4h-5.6z\"/></svg>",
+      "thumb_label": "Crypto Pulse"
+    },
+    {
       "id": "article9",
       "file": "blog/article9.html",
       "title": "Stocks Stage Their Best Week in Over a Year While Crypto Stays Stuck Below $60,000",
